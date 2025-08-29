@@ -1,0 +1,24 @@
+# Sensitive files
+config.php
+client_secret.json
+token.json
+scheduler.lock
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
